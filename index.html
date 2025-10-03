@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Página Web Bask</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f0f8ff;
+      color: #333;
+      text-align: center;
+    }
+    header {
+      background: #004d40;
+      color: white;
+      padding: 30px 10px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+    .productos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 0 10px;
+    }
+    .producto {
+      background: #ffffff;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      padding: 15px;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .producto:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+    }
+    .producto img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 6px;
+    }
+    .producto h2 {
+      margin: 15px 0 8px;
+      color: #004d40;
+    }
+    .producto p {
+      font-size: 0.9em;
+      margin: 8px 0;
+    }
+    .producto .precio {
+      font-weight: bold;
+      color: #00796b;
+      margin: 8px 0;
+    }
+    footer {
+      background: #004d40;
+      color: white;
+      padding: 20px 10px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Catálogo Bask</h1>
+    <p>Buena calidad, adaptado a todos los cuerpos y customizable</p>
+  </header>
+
+  <section class="productos">
+    <div class="producto">
+      <img src="img/traje-hombre.png" alt="Traje hombre">
+      <h2>Traje hombre</h2>
+      <p>Buena calidad, se adapta a todos los cuerpos. Colores: rojo, azul, verde, blanco, amarillo, naranja (personalizable)</p>
+      <div class="precio">$70.000</div>
+    </div>
+
+    <div class="producto">
+      <img src="img/traje-mujer.png" alt="Traje mujer">
+      <h2>Traje mujer</h2>
+      <p>Buena calidad, se adapta a todos los cuerpos. Colores: rojo, rosa, violeta, blanco, fucsia (personalizable)</p>
+      <div class="precio">$70.000</div>
+    </div>
+
+    <div class="producto">
+      <img src="img/traje-nina.png" alt="Traje niña">
+      <h2>Traje niña</h2>
+      <p>Para niñas de 5 a 12 años. Colores: rosa, lila, amarillo, verde lima. Estampados: tortugas, flores, estrellas.</p>
+      <div class="precio">$30.000</div>
+    </div>
+
+    <div class="producto">
+      <img src="img/pack-kids.png" alt="Pack kids">
+      <h2>Pack kids</h2>
+      <p>Incluye: tabla de surf, traje de neopreno, gafas de buceo, botines de neopreno, leash para tabla.</p>
+      <div class="precio">$100.000</div>
+    </div>
+
+    <div class="producto">
+      <img src="img/pack-adults.png" alt="Pack adults">
+      <h2>Pack adults</h2>
+      <p>Incluye: tabla de surf, remo, mochila de transporte, aleta, leash, kit de reparación.</p>
+      <div class="precio">$120.000</div>
+    </div>
+
+    <div class="producto">
+      <img src="img/tabla-adultos.png" alt="Tabla surf adultos">
+      <h2>Tabla surf adultos</h2>
+      <p>Diseño con punta ovalada (personalizable)</p>
+      <div class="precio">$90.000</div>
+    </div>
+
+    <div class="producto">
+      <img src="img/tabla-ninos.png" alt="Tabla para niños">
+      <h2>Tabla para niños</h2>
+      <p>Personalizada</p>
+      <div class="precio">$50.000</div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Bask Surf — Contacto: 53816381</p>
+  </footer>
+
+</body>
+</html>
